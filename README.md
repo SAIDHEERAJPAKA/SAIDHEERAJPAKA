@@ -35,16 +35,6 @@ I am an MBA graduate based in Dublin, Ireland, passionate about leveraging data,
 
 ---
 
-### 🚀 Featured Projects
-
-#### 🏥 Pulse & Profit: Healthcare Revenue Analytics
-*Analyzed 55,000+ hospital records to identify financial drivers and operational inefficiencies.*
-*   **The Work:** Data Profiling, Data Cleaning (Power Query), Dashboarding, Stakeholder Q&A.
-*   **The Result:** Built an executive dashboard tracking **$1.41B** in revenue, highlighting Diabetes/Obesity as top drivers and a 33% inconclusive lab test rate.
-*   **Skills:** `Power BI` | `Confluence` | `Data Quality` | `Business Strategy`
-*   🔗 **[View the Full Project Repository](https://github.com/SAIDHEERAJPAKA/Pulse-and-Profit-Data-Profiling-and-DQA-Analysis)**
-
----
 
 ### 📫 Connect with Me
 *   **LinkedIn:** [Sai Dheeraj Paka](https://www.linkedin.com/in/sai-dheeraj-paka/)
